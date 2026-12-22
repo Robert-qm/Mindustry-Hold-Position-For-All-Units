@@ -59,6 +59,9 @@
 ---
 
 ## 安装
+建议：选择从Github导入 [导入网址](https://github.com/Robert-qm/Mindustry-Hold-Position-For-All-Units) 有更新支持～
+
+或者
 
 1. 把仓库打包成 zip（或直接用 Release 里的 zip），**不要解压**；
 2. 游戏主菜单 →「模组」→「导入模组」→ 选 zip；
